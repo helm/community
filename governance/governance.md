@@ -75,7 +75,7 @@ Membership in a group uses the following:
 - Any Helm maintainer is eligible
 - A Helm maintainer joins a group by a simple majority vote of the Helm maintainers
 - A member may step down by emailing the [Helm mailing list](https://lists.cncf.io/g/cncf-helm).
-- Members MUST remain active Helm maintainers. A member who becomes emeritus, or who is unresponsive for > 3 months, leaves the group unless a [super-majority](https://en.wikipedia.org/wiki/Supermajority#Two-thirds_vote) of the other members agrees to extend the period to be greater than 3 months
+- Members MUST remain active Helm maintainers. A member who becomes emeritus, or who is unresponsive for > 3 months, leaves the group unless a [two-thirds super-majority](https://en.wikipedia.org/wiki/Supermajority#Two-thirds) of the other members agrees to extend the period to be greater than 3 months
 
 Once voted in, a member stays in a group until stepping down (or, in rare cases, being removed).
 
