@@ -58,7 +58,7 @@ Each project keeps a record of its maintainers (e.g., an OWNERS file). Changes t
 - When a project has no maintainers the Helm maintainers must designate new maintainers or archive the project
 - When maintainers no longer maintain active projects, they become emeritus maintainers
 
-Every active repository must have an explicitly designated maintainer group or delegated team responsible for it. Repositories without an active owner must be assigned a new owner or archived.
+The [community repository](https://github.com/helm/community) is maintained collectively by all Helm maintainers. It is not a separate project for the purposes of establishing maintainership. Every other active repository must have an explicitly designated maintainer group or delegated team responsible for it. Repositories without an active owner must be assigned a new owner or archived.
 
 ### Delegated teams
 
@@ -77,10 +77,6 @@ Helm Admins are responsible for:
 - Managing organization settings, secrets, and security policies (e.g., requiring two-factor authentication)
 - Approving and removing GitHub Apps, bots, and other integrations
 - Controlling access to other Helm assets where an administrator is needed, such as hosting and project calendars
-- Administering the community repository on behalf of all Helm maintainers
-- Reviewing changes to designated governance and project-level files and verifying required governance approvals before merging
-
-GitHub can require a fixed number of approvals or approvals from designated code owners, but cannot automatically enforce all of the decision making rules in this document and [HIP 1](../hips/hip-0001.md), such as simple or super-majority votes of all eligible maintainers. Helm Admins verify that the applicable requirements have been met before merging protected changes.
 
 The team acts on decisions made elsewhere. It has no decision making power of its own beyond what is needed to keep the organization secure, and in an emergency (e.g., a compromised account) a member may act first and report to the maintainers afterwards. Requests for the team are made by opening an issue in the [community repository](https://github.com/helm/community) or by emailing [helm-admin@lists.cncf.io](mailto:helm-admin@lists.cncf.io).
 
@@ -93,6 +89,8 @@ The security team responds to vulnerability reports. The team's responsibilities
 ## Decision Making at the Helm org level
 
 Decisions at the Helm org level are those that affect the Helm organization as a whole, including cross-project decisions that cannot be resolved by the maintainers of the projects involved.
+
+Helm maintainers are collectively responsible for ensuring that changes are not merged before the applicable decision making requirements in this document and [HIP 1](../hips/hip-0001.md) have been met.
 
 When maintainers need to make decisions there are two ways decisions are made, unless described elsewhere.
 
