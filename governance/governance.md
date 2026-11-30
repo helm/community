@@ -31,7 +31,7 @@ Together, the Helm maintainers are responsible for:
 - Overseeing the resolution and disclosure of security issues
 - Managing financial decisions related to Helm
 
-These decisions are made using the process in [Decision Making at the Helm org level](#decision-making-at-the-helm-org-level).
+These decisions are made using the process in [Decision Making for Helm as a whole](#decision-making-for-helm-as-a-whole).
 
 Maintainers do not need to be software developers. No explicit role is placed upon them and they can be anyone appropriate for the work being produced. For example, if a repository is for documentation it would be appropriate for maintainers to be editors.
 
@@ -52,8 +52,8 @@ Some projects cover more than one repo (e.g., the Charts project manages chart-t
 Each project keeps a record of its maintainers (e.g., an OWNERS file). Changes to the maintainers of a group use the following:
 
 - A maintainer may step down from a project by emailing the [Helm mailing list](https://lists.cncf.io/g/cncf-helm)
-- Maintainers MUST remain active. If they are unresponsive for > 3 months they will be automatically removed from a project unless a [super-majority](https://en.wikipedia.org/wiki/Supermajority#Two-thirds_vote) of the other maintainers of that project agrees to extend the period to be greater than 3 months
-- New maintainers can be added to a project by a [two-thirds super-majority](https://en.wikipedia.org/wiki/Supermajority#Two-thirds) vote of the existing maintainers of that project. Nomination can happen on the public [Helm mailing list](https://lists.cncf.io/g/cncf-helm) with voting on the private maintainer list. It can also happen from a pull request to the record of maintainers for the project with voting happening through approvals on the pull request
+- Maintainers MUST remain active. If they are unresponsive for > 3 months they will be automatically removed from a project unless a two-thirds super-majority of the other maintainers of that project agrees to extend the period to be greater than 3 months
+- New maintainers can be added to a project by a two-thirds super-majority vote of the existing maintainers of that project. Nomination can happen on the public [Helm mailing list](https://lists.cncf.io/g/cncf-helm) with voting on the private maintainer list. It can also happen from a pull request to the record of maintainers for the project with voting happening through approvals on the pull request
 - A person added to their first project becomes a Helm maintainer at the same time. No second vote is held
 - When a project has no maintainers the Helm maintainers must designate new maintainers or archive the project
 - When maintainers no longer maintain active projects, they become emeritus maintainers
@@ -80,15 +80,15 @@ Helm Admins are responsible for:
 
 The team acts on decisions made elsewhere. It has no decision making power of its own beyond what is needed to keep the organization secure, and in an emergency (e.g., a compromised account) a member may act first and report to the maintainers afterwards. Requests for the team are made by opening an issue in the [community repository](https://github.com/helm/community) or by emailing [helm-admin@lists.cncf.io](mailto:helm-admin@lists.cncf.io).
 
-The team started with the people who were Helm org maintainers when this structure was adopted. Its members are listed in [ADMINS.md](../ADMINS.md). Helm Admins are appointed and removed by a super-majority vote of the Helm maintainers.
+The team started with the people who were Helm org maintainers when this structure was adopted. Its members are listed in [ADMINS.md](../ADMINS.md). Helm Admins are appointed and removed by a two-thirds super-majority vote of the Helm maintainers.
 
 #### Security Team
 
 The security team responds to vulnerability reports. The team's responsibilities and process are described in [SECURITY.md](../SECURITY.md).
 
-## Decision Making at the Helm org level
+## Decision Making for Helm as a whole
 
-Decisions at the Helm org level are those that affect the Helm organization as a whole, including cross-project decisions that cannot be resolved by the maintainers of the projects involved.
+Decisions for Helm as a whole are those that affect the Helm organization as a whole, including cross-project decisions that cannot be resolved by the maintainers of the projects involved.
 
 Helm maintainers are collectively responsible for ensuring that changes are not merged before the applicable decision making requirements in this document and [HIP 1](../hips/hip-0001.md) have been met.
 
@@ -96,21 +96,30 @@ When maintainers need to make decisions there are two ways decisions are made, u
 
 The default decision making process is [lazy-consensus](http://communitymgt.wikia.com/wiki/Lazy_consensus). This means that any decision is considered supported by the team making it as long as no one objects. Silence on any consensus decision is implicit agreement and equivalent to explicit agreement. Explicit agreement may be stated at will.
 
-When a consensus cannot be found a maintainer can call for a [majority](https://en.wikipedia.org/wiki/Majority) vote on a decision.
+When a consensus cannot be found a maintainer can call for a majority vote on a decision.
 
 Many of the day-to-day project maintenance can be done by a lazy consensus model. But the following items must be called to a vote of the Helm maintainers:
 
-- Enforcing a CoC violation (super majority)
-- Removing a maintainer for any reason other than inactivity (super majority)
-- Changing the governance rules (this document) (super majority)
+- Enforcing a CoC violation (two-thirds super-majority)
+- Removing a maintainer for any reason other than inactivity (two-thirds super-majority)
+- Changing the governance rules (this document) (two-thirds super-majority)
 - Licensing and intellectual property changes (including new logos, wordmarks) (simple majority)
 - Adding, archiving, or removing projects (simple majority)
-- Appointing or removing Helm Admins (super majority)
+- Appointing or removing Helm Admins (two-thirds super-majority)
 - Spending Helm/CNCF money on anything CNCF deems "not cheap and easy" (simple majority)
 
-Every Helm maintainer has one vote. A vote is open for a minimum of three business days. The required majority or super-majority is calculated against all eligible Helm maintainers, not only the votes cast.
+Every Helm maintainer has one vote. A vote is open for a minimum of three business days.
 
 Other decisions may, but do not need to be, called out and put up for decision on the [Helm mailing list](https://lists.cncf.io/g/cncf-helm) at any time and by anyone. By default, any decisions called to a vote will be for a _simple majority_ vote.
+
+## Voting rules
+
+For organization-wide votes, the following thresholds apply:
+
+- A simple majority requires affirmative votes from more than half of all eligible voters.
+- A two-thirds super-majority requires affirmative votes from at least two-thirds of all eligible voters.
+
+Voting thresholds are calculated against all eligible Helm maintainers, not only the votes cast.
 
 ## Code of Conduct
 
